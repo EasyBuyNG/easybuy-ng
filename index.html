@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#071d49">
+    <meta name="description" content="EasyBuy NG brings airtime, data, bills and more into one simple place.">
+    <title>EasyBuy NG — Everyday payments, made easy</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#home" aria-label="EasyBuy NG home">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          <span>easybuy<span class="brand-ng">NG</span></span>
+        </a>
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a class="nav-link active" href="#home">Home</a>
+          <a class="nav-link" href="#services">Services</a>
+          <a class="nav-link" href="#dashboard">Dashboard</a>
+          <a class="nav-link" href="#support">Support</a>
+        </nav>
+        <div class="header-actions">
+          <label class="currency-picker">
+            <span class="sr-only">Display currency</span>
+            <select id="currency-select" aria-label="Display currency">
+              <option value="NGN">NGN ₦</option>
+              <option value="USD">USD $</option>
+              <option value="GBP">GBP £</option>
+            </select>
+          </label>
+          <button class="button button-quiet sign-in-button" data-open-dialog="auth-dialog" data-auth-mode="login">Log in</button>
+          <button class="button button-primary sign-up-button" data-open-dialog="auth-dialog" data-auth-mode="register">Get started</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="demo-banner" role="status">
+      <span class="demo-badge">DEMO ONLY</span>
+      <span>Sign-in, registration, wallet funding, and payments are disabled. No personal or payment details are collected.</span>
+    </div>
+
+    <main>
+      <section class="hero section-shell" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR EVERYDAY, IN ONE PLACE</div>
+          <h1>Life moves fast.<br><span>Pay easy.</span></h1>
+          <p class="hero-description">A simpler way to top up, pay bills and keep your essentials moving. All from one friendly place.</p>
+          <div class="hero-actions">
+            <a class="button button-primary button-large" href="#services">Explore services <span aria-hidden="true">↗</span></a>
+            <button class="button button-outline button-large" data-open-dialog="auth-dialog">Registration disabled in demo</button>
+          </div>
+          <div class="trust-line"><span class="shield-icon" aria-hidden="true">✓</span> Clear prices. No surprises. You stay in control.</div>
+        </div>
+        <div class="hero-visual" aria-label="EasyBuy NG services at a glance">
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="float-chip chip-top"><span class="chip-icon data-icon">⌁</span><span><b>Top up in a tap</b><small>Data &amp; airtime</small></span><span class="chip-arrow">↗</span></div>
+          <div class="phone-card">
+            <div class="phone-top"><span class="phone-greeting">Good day 👋</span><span class="phone-avatar">E</span></div>
+            <p class="phone-label">Your wallet</p>
+            <div class="wallet-blur">Connect to view balance</div>
+            <div class="phone-card-footer"><span class="lock-dot">●</span> Your money, your move</div>
+            <div class="phone-divider"></div>
+            <div class="phone-shortcuts">
+              <span><i class="shortcut-icon purple">▤</i>Data</span>
+              <span><i class="shortcut-icon blue">ϟ</i>Bills</span>
+              <span><i class="shortcut-icon coral">▱</i>TV</span>
+              <span><i class="shortcut-icon green">＋</i>More</span>
+            </div>
+            <div class="phone-activity"><span class="activity-mark">↗</span><span><b>Recent activity</b><small>Your transactions will show here</small></span><span class="activity-chevron">›</span></div>
+          </div>
+          <div class="float-chip chip-bottom"><span class="mini-check">✓</span><span><b>Made for real life</b><small>Simple from start to finish</small></span></div>
+          <span class="hero-sparkle sparkle-one" aria-hidden="true">✳</span>
+          <span class="hero-sparkle sparkle-two" aria-hidden="true">✦</span>
+        </div>
+      </section>
+
+      <section class="quick-strip section-shell" aria-label="Popular services">
+        <div class="quick-label"><span>Popular<br>right now</span><span class="quick-arrow">↘</span></div>
+        <button class="quick-item" data-service="data"><span class="quick-symbol quick-data">⌁</span><span><b>Buy data</b><small>All networks</small></span><span class="quick-chevron">↗</span></button>
+        <button class="quick-item" data-service="airtime"><span class="quick-symbol quick-airtime">◌</span><span><b>Buy airtime</b><small>Instant top-ups</small></span><span class="quick-chevron">↗</span></button>
+        <button class="quick-item" data-service="electricity"><span class="quick-symbol quick-electric">ϟ</span><span><b>Electricity</b><small>Pay your bills</small></span><span class="quick-chevron">↗</span></button>
+        <button class="quick-item" data-service="tv"><span class="quick-symbol quick-tv">▣</span><span><b>TV subscription</b><small>Stay entertained</small></span><span class="quick-chevron">↗</span></button>
+      </section>
+
+      <section class="services-section section-shell section-pad" id="services">
+        <div class="section-heading">
+          <div><div class="eyebrow">WHAT YOU CAN DO</div><h2>Everyday essentials,<br class="mobile-break"> sorted.</h2></div>
+          <p>Browse what you need. We'll keep the experience straightforward, every time.</p>
+        </div>
+        <div class="service-grid">
+          <button class="service-card" data-service="data">
+            <span class="service-icon icon-data"><span>⌁</span></span><span class="card-arrow">↗</span>
+            <b>Data bundles</b><span>Stay connected with plans from MTN, Airtel, Glo and 9mobile.</span><small>4 networks <i>→</i></small>
+          </button>
+          <button class="service-card" data-service="airtime">
+            <span class="service-icon icon-airtime"><span>◌</span></span><span class="card-arrow">↗</span>
+            <b>Airtime</b><span>Top up any network whenever you need to.</span><small>All networks <i>→</i></small>
+          </button>
+          <button class="service-card" data-service="electricity">
+            <span class="service-icon icon-electricity"><span>ϟ</span></span><span class="card-arrow">↗</span>
+            <b>Electricity</b><span>Prepaid and postpaid meter bill payments.</span><small>Power your day <i>→</i></small>
+          </button>
+          <button class="service-card" data-service="tv">
+            <span class="service-icon icon-tv"><span>▣</span></span><span class="card-arrow">↗</span>
+            <b>TV subscriptions</b><span>DStv, GOtv and StarTimes in a few simple steps.</span><small>Pick your plan <i>→</i></small>
+          </button>
+          <button class="service-card" data-service="exam">
+            <span class="service-icon icon-exam"><span>▤</span></span><span class="card-arrow">↗</span>
+            <b>Exam PINs</b><span>Get ready for the next step in your education.</span><small>Available providers shown at checkout <i>→</i></small>
+          </button>
+          <button class="service-card" data-service="gift">
+            <span class="service-icon icon-gift"><span>◇</span></span><span class="card-arrow">↗</span>
+            <b>Gift cards</b><span>Explore digital gift cards for the people you love.</span><small>Browse categories <i>→</i></small>
+          </button>
+        </div>
+        <div class="coming-note"><span class="note-info">i</span><span>Services are shown for preview. Live availability and pricing will appear when providers are connected.</span></div>
+      </section>
+
+      <section class="dashboard-section" id="dashboard">
+        <div class="section-shell dashboard-inner">
+          <div class="dashboard-intro">
+            <div class="eyebrow eyebrow-light">YOUR EASYBUY SPACE</div>
+            <h2>Everything you need,<br>at a glance.</h2>
+            <p>Your wallet and activity will live here once you sign in. This preview doesn't create accounts or record transactions.</p>
+            <button class="button button-light" data-open-dialog="auth-dialog">Sign-in disabled in demo <span aria-hidden="true">↗</span></button>
+          </div>
+          <div class="dashboard-preview">
+            <div class="dashboard-topline"><span>Account overview</span><span class="preview-tag"><i></i> PREVIEW</span></div>
+            <div class="balance-card">
+              <div><span class="muted-label">Wallet balance</span><span class="balance-value" id="wallet-balance">—</span></div>
+              <span class="wallet-symbol">₦</span>
+              <p id="wallet-message">Sign in to connect your wallet</p>
+              <button class="add-money-button" data-open-dialog="auth-dialog" data-auth-mode="login">Add money <span>＋</span></button>
+            </div>
+            <div class="dashboard-lower">
+              <div class="activity-card">
+                <div class="activity-heading"><b>Recent transactions</b><a href="#transactions">See all</a></div>
+                <div class="empty-activity"><span class="empty-icon">↗</span><span><b>No transactions yet</b><small>Your activity will appear here</small></span></div>
+              </div>
+              <div class="dashboard-stat"><span class="stat-icon">◷</span><small>Transactions</small><b>—</b><span>Available after sign in</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="transactions-section section-shell" id="transactions">
+        <div class="transactions-copy"><div class="eyebrow">YOUR ACTIVITY</div><h2>A clear view of<br>every move.</h2><p>Find your past purchases and payment status in one place once your account is connected.</p><button class="text-button" data-open-dialog="auth-dialog" data-auth-mode="login">Sign in to view activity <span>→</span></button></div>
+        <div class="transactions-card">
+          <div class="transaction-card-head"><span>Transaction history</span><button class="filter-button" type="button" disabled>All activity <span>⌄</span></button></div>
+          <div class="transaction-empty-art"><div class="receipt-art"><span>☰</span><i></i><i></i><i></i><b>· · ·</b></div><span class="art-orbit"></span></div>
+          <b class="empty-title">Nothing to show just yet</b><span class="empty-subtitle">Your completed activity will appear here.</span>
+        </div>
+      </section>
+
+      <section class="currency-section section-shell">
+        <div class="currency-icon">↗</div>
+        <div><div class="eyebrow">MADE FOR YOU</div><h3>Your currency, your preference.</h3><p>Choose Nigerian Naira, US Dollars or British Pounds for display. Live exchange rates are not configured in this preview.</p></div>
+        <div class="currency-options" aria-label="Available display currencies"><span>₦ NGN</span><span>$ USD</span><span>£ GBP</span></div>
+      </section>
+
+      <section class="support-section" id="support">
+        <div class="section-shell support-inner">
+          <div class="support-copy"><div class="eyebrow eyebrow-light">HERE WHEN YOU NEED US</div><h2>A little help goes<br>a long way.</h2><p>Questions about a service or just need a hand? We're building support that puts you first.</p></div>
+          <div class="support-card"><span class="support-icon">✳</span><div><b>Talk to our team</b><p>Reach out by email and we'll point you in the right direction.</p><a href="mailto:support@easybuy.ng">support@easybuy.ng <span>↗</span></a></div></div>
+          <div class="support-card support-card-muted"><span class="support-icon">⌁</span><div><b>Help centre</b><p>Guides and answers for your EasyBuy experience.</p><span class="coming-soon">Coming soon</span></div></div>
+        </div>
+      </section>
+
+      <section class="admin-section section-shell" id="admin">
+        <div class="admin-icon">▦</div><div><div class="eyebrow">FOR THE TEAM</div><h3>Admin workspace</h3><p>Operations tools belong behind a separate, authenticated admin service. This static preview has no admin access or customer data.</p></div><span class="admin-badge">NOT CONNECTED</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main section-shell">
+        <div class="footer-brand"><a class="brand brand-light" href="#home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>easybuy<span class="brand-ng">NG</span></span></a><p>Everyday payments, made easy.</p></div>
+        <div class="footer-links"><div><b>Explore</b><a href="#services">Services</a><a href="#dashboard">Your dashboard</a></div><div><b>Need help?</b><a href="#support">Customer support</a><a href="mailto:support@easybuy.ng">Email us</a></div><div><b>Your account</b><a href="#dashboard">Wallet</a><a href="#transactions">Transaction history</a></div></div>
+      </div>
+      <div class="footer-bottom section-shell"><span>© <span id="current-year"></span> EasyBuy NG. Built for everyday.</span><span class="prototype-disclaimer">Preview only · Payments are not enabled</span></div>
+    </footer>
+
+    <dialog class="app-dialog" id="auth-dialog" aria-labelledby="auth-title">
+      <button class="dialog-close" aria-label="Close dialog" data-close-dialog>×</button>
+      <div class="dialog-brand"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span> easybuy<span class="brand-ng">NG</span></div>
+      <div class="dialog-eyebrow">DEMO ONLY</div>
+      <h2 id="auth-title">Sign-in is disabled</h2>
+      <p class="dialog-intro" id="auth-intro">This public preview does not accept registrations or login details. No account or password fields are available.</p>
+      <div class="demo-state" role="note">Account access will be enabled only after a secure authentication backend is configured.</div>
+      <button class="button button-disabled button-full" type="button" disabled>Login and registration unavailable</button>
+    </dialog>
+
+    <dialog class="app-dialog service-dialog" id="service-dialog" aria-labelledby="service-title">
+      <button class="dialog-close" aria-label="Close dialog" data-close-dialog>×</button>
+      <div class="dialog-eyebrow">DEMO SERVICE PREVIEW</div>
+      <h2 id="service-title">Data bundles</h2>
+      <p class="dialog-intro" id="service-intro">Explore the services planned for EasyBuy NG.</p>
+      <div class="service-provider-list" id="service-provider-list"></div>
+      <div class="demo-state" role="note">Purchases are disabled. This demo has no account, meter, recipient, or payment fields and creates no transactions.</div>
+      <button class="button button-disabled button-full" type="button" disabled>Purchases unavailable in demo</button>
+    </dialog>
+  </body>
+</html>
